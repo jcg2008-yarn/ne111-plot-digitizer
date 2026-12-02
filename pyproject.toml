@@ -1,0 +1,23 @@
+[project]
+name = "ne111-plot-digitizer"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Jal Gajjar", email = "jgajjar@uwaterloo.ca" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "plotly>=7.2.0",
+    "streamlit>=1.68.0",
+    "streamlit-plotly-events>=0.0.6",
+]
+
+[project.scripts]
+ne111-plot-digitizer = "ne111_plot_digitizer:main"
+
+[build-system]
+requires = ["uv_build>=0.13.11,<0.14.0"]
+build-backend = "uv_build"
