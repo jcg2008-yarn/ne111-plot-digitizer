@@ -88,7 +88,10 @@ starlette==1.10.0
 streamlit==1.68.0
     # via
     #   ne111-plot-digitizer
+    #   streamlit-image-coordinates
     #   streamlit-plotly-events
+streamlit-image-coordinates==0.4.1
+    # via ne111-plot-digitizer
 streamlit-plotly-events==0.0.6
     # via ne111-plot-digitizer
 typing-extensions==4.16.0

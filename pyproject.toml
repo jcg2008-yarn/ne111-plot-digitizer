@@ -12,6 +12,7 @@ dependencies = [
     "pillow>=13.0.0",
     "plotly>=7.2.0",
     "streamlit>=1.68.0",
+    "streamlit-image-coordinates>=0.4.1",
     "streamlit-plotly-events>=0.0.6",
 ]
 
